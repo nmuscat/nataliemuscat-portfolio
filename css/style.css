@@ -895,3 +895,110 @@ a.wd-project-link:hover { text-decoration: underline; }
 @media (max-width: 480px) {
   .site-footer { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
 }
+
+
+/* ── SERVICES PAGE ───────────────────────────────────────── */
+
+.sv-intro {
+  max-width: 640px;
+  margin-top: 1.25rem;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: var(--stone);
+  line-height: 1.75;
+}
+
+.sv-section {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 3rem) var(--gutter);
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+}
+
+.sv-label {
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ember);
+  margin-bottom: 1.75rem;
+}
+
+.sv-packages {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.sv-package {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.sv-package-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--dark);
+  margin-bottom: 0.35rem;
+}
+
+.sv-package-desc {
+  font-size: 0.88rem;
+  color: var(--stone);
+  line-height: 1.7;
+}
+
+.sv-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.sv-tags li {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--dark);
+  border: 1px solid color-mix(in srgb, var(--sand) 70%, transparent);
+  padding: 0.45rem 0.9rem;
+}
+
+@media (max-width: 680px) {
+  .sv-packages { grid-template-columns: 1fr; }
+}
+
+
+/* ── HOMEPAGE — SERVICES TEASER ──────────────────────────── */
+
+.home-services {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 3rem) var(--gutter) clamp(3rem, 6vw, 4.5rem);
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.home-services > div { max-width: 640px; }
+
+.home-services .hero-eyebrow { margin-bottom: 0.6rem; }
+
+.home-services-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: var(--dark);
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+.home-services-desc {
+  font-size: 0.9rem;
+  color: var(--stone);
+  line-height: 1.75;
+}
