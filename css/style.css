@@ -388,11 +388,17 @@ a { color: inherit; }
 /* ── PHOTOGRAPHY — MASONRY ───────────────────────────────── */
 
 .masonry {
-  columns: 3;
-  column-gap: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
   padding: 0 var(--gutter) clamp(3rem, 6vw, 5rem);
   max-width: var(--max-w);
   margin: 0 auto;
+}
+
+.masonry-col {
+  flex: 1;
+  min-width: 0;
 }
 
 .masonry-item {
@@ -425,8 +431,10 @@ a { color: inherit; }
   object-fit: cover;
 }
 
+/* Phones: drop the fixed columns and let photos flow into 2 (then 1) */
 @media (max-width: 680px) {
-  .masonry { columns: 2; }
+  .masonry { display: block; columns: 2; column-gap: 12px; }
+  .masonry-col { display: contents; }
 }
 
 @media (max-width: 400px) {

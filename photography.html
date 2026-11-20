@@ -60,60 +60,103 @@
               <img src="images/your-photo.jpg" alt="Brief description of the shot" />
             </div>
 
-         3. Add or remove <div class="masonry-item"> blocks to match
-            however many photos you have. Order them however you like —
-            the browser handles column placement automatically.
+         3. Photos are grouped into three <div class="masonry-col">
+            columns (left, middle, right). Put each photo block inside
+            the column where you want it to appear, top to bottom.
+            Try to keep the three columns about the same total height.
+            On phones the columns merge and photos flow into 2 columns.
 
          TIP: For best results, export photos at 1200px wide, saved as
          high-quality JPG. WebP also works and loads faster.
     -->
     <section class="masonry" aria-label="Photo gallery">
 
-      <div class="masonry-item reveal">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Gladiator_Tire_Wheel-Rebelle.jpg" alt="Close-up of a muddy Milestar Patagonia tire and bronze Thret wheel on a Jeep Gladiator with a Rebelle Rally door plate" loading="lazy"></div>
+      <!-- Column 1 -->
+      <div class="masonry-col">
+
+        <div class="masonry-item reveal">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Bronco_Trail_Climb.jpg" alt="Ford Bronco with a rooftop tent climbing a rocky desert trail, framed by blurred brush" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Red_Jeep_Dust_Climb.jpg" alt="Red Jeep Wrangler kicking up dust on a rocky climb with mountains behind" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Tune_Camper-Sunset_Reflection.jpg" alt="Tune camper logo with the sunset reflected in the camper window" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Camp_Dog-Bandana.jpg" alt="Dog in a green bandana resting on a mat at camp" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Gladiator_Tune_Camper-Sunset.jpg" alt="Jeep Gladiator with a Tune camper at sunset, the sky reflected in the camper window" loading="lazy"></div>
+        </div>
+
       </div>
 
-      <div class="masonry-item reveal reveal-delay-1">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Gladiator_Tune_Camper-Sunset.jpg" alt="Jeep Gladiator with a Tune camper at sunset, the sky reflected in the camper window" loading="lazy"></div>
+      <!-- Column 2 -->
+      <div class="masonry-col">
+
+        <div class="masonry-item reveal reveal-delay-1">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Rubicon_Rock_Flex.jpg" alt="Green Jeep Wrangler Rubicon flexing over granite boulders, shot low at the front tire" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-1">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Side_Profile_Jeep-Sunset.jpeg" alt="Image of a Jeep Wrangler from the passenger side at sunset"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-1">
+          <div class="masonry-placeholder" style="height:100%">
+            <img src="images/Full_Jeep-Front.jpeg" alt="Image of a Jeep Wrangler from the front"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-1">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Aston_Martin_Wheel_Brake.jpg" alt="Close-up of an Aston Martin alloy wheel and brake caliper" loading="lazy"></div>
+        </div>
+
       </div>
 
-      <div class="masonry-item reveal reveal-delay-2">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Bronco_Trail_Climb.jpg" alt="Ford Bronco with a rooftop tent climbing a rocky desert trail, framed by blurred brush" loading="lazy"></div>
+      <!-- Column 3 -->
+      <div class="masonry-col">
+
+        <div class="masonry-item reveal reveal-delay-2">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Gladiator_Tire_Wheel-Rebelle.jpg" alt="Close-up of a muddy Milestar Patagonia tire and bronze Thret wheel on a Jeep Gladiator with a Rebelle Rally door plate" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/K5_Blazer_Trail_Climb.jpg" alt="Square-body Chevy Blazer with amber lights and smiley-face light covers climbing a rocky desert trail" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Aston_Martin_Sun_Flare.jpg" alt="Black Aston Martin convertible from a low front angle with the sun flaring behind it" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Camp_Dog-Tire.jpg" alt="Dog in a bandana looking up beside a Milestar Patagonia tire on a bronze Thret wheel" loading="lazy"></div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2">
+          <div class="masonry-placeholder" style="height:100%;">
+            <img src="images/Full_Jeep-Rear.jpeg" alt="Image of a Jeep Wrangler from behind on a sandy overlook"></div>
+        </div>
+
       </div>
 
-      <div class="masonry-item reveal">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/K5_Blazer_Trail_Climb.jpg" alt="Square-body Chevy Blazer with amber lights and smiley-face light covers climbing a rocky desert trail" loading="lazy"></div>
-      </div>
-
-      <div class="masonry-item reveal reveal-delay-1">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Desert_Camp-Dusk.jpg" alt="Overland camp of rooftop tents and trucks below desert mountains at dusk" loading="lazy"></div>
-      </div>
-
-      <div class="masonry-item reveal">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Side_Profile_Jeep-Sunset.jpeg" alt="Image of a Jeep Wrangler from the passenger side at sunset"></div>
-      </div>
-
-      <div class="masonry-item reveal reveal-delay-2">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Camp_Dog-Bandana.jpg" alt="Dog in a green bandana resting on a mat at camp" loading="lazy"></div>
-      </div>
-
-      <div class="masonry-item reveal">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/Full_Jeep-Rear.jpeg" alt="Image of a Jeep Wrangler from behind on a sandy overlook"></div>
-      </div>
-
-      <div class="masonry-item reveal reveal-delay-1">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/BFG_Tire_Focus-Rocks.jpeg" alt="Image of a Jeep Wrangler BFG Tire as the main focus"></div>
-      </div>
-
+      <!-- Unused placeholder slots -->
       <!-- <div class="masonry-item reveal reveal-delay-2">
         <div class="masonry-placeholder" style="height:280px;"><span>your-photo.jpg</span></div>
       </div> -->
@@ -129,16 +172,6 @@
       <div class="masonry-item reveal">
         <div class="masonry-placeholder" style="height:260px;"><span>your-photo.jpg</span></div>
       </div> -->
-
-      <div class="masonry-item reveal reveal-delay-1">
-        <div class="masonry-placeholder" style="height:100%;">
-          <img src="images/BFG_Tire_Focus-View.jpeg" alt="Image of a Jeep Wrangler BFG Tire with a view behind it"></div>
-      </div>
-
-      <div class="masonry-item reveal reveal-delay-2">
-        <div class="masonry-placeholder" style="height:100%">
-          <img src="images/Full_Jeep-Front.jpeg" alt="Image of a Jeep Wrangler from the front"></div>
-      </div>
 
       <!-- <div class="masonry-item reveal">
         <div class="masonry-placeholder" style="height:200px;"><span>your-photo.jpg</span></div>
