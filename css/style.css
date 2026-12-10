@@ -978,6 +978,143 @@ a.wd-project-link:hover { text-decoration: underline; }
 }
 
 
+/* Example line under each service */
+.sv-example {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--stone);
+  margin-top: 0.85rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--ember);
+}
+
+/* Numbers row */
+.sv-stats {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 3rem) var(--gutter);
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.sv-stat { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.sv-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  color: var(--ember);
+  line-height: 1;
+}
+
+.sv-stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+@media (max-width: 680px) {
+  .sv-stats { grid-template-columns: 1fr; }
+}
+
+.sv-events {
+  grid-column: 1 / -1;
+  font-size: 0.88rem;
+  color: var(--stone);
+  margin-top: 0.5rem;
+}
+
+/* Testimonial */
+.sv-quote {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 3rem) var(--gutter);
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+}
+
+.sv-quote blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+  color: var(--dark);
+  line-height: 1.4;
+  max-width: 760px;
+}
+
+.sv-quote figcaption {
+  margin-top: 1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--ember);
+}
+
+/* Call to action at the bottom of the Services page */
+.sv-cta { padding-bottom: clamp(3rem, 6vw, 5rem); }
+
+.sv-cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: var(--dark);
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.sv-cta-text {
+  font-size: 0.95rem;
+  color: var(--stone);
+  margin: 1.5rem 0 1.5rem;
+}
+
+.sv-cta-btn { font-size: 0.85rem; padding: 0.95rem 2rem; }
+
+/* Service rows: small photo beside the text, alternating sides */
+.sv-services {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+}
+
+.sv-row {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 560px);
+  justify-content: start;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  padding: clamp(2rem, 4vw, 3rem) var(--gutter);
+}
+
+.sv-row + .sv-row {
+  border-top: 1px solid color-mix(in srgb, var(--sand) 40%, transparent);
+}
+
+.sv-row--flip { grid-template-columns: minmax(0, 560px) 260px; justify-content: end; }
+.sv-row--flip .sv-photo { order: 2; }
+
+.sv-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.sv-row-text { max-width: 560px; }
+
+@media (max-width: 680px) {
+  .sv-row, .sv-row--flip { grid-template-columns: 1fr; }
+  .sv-row--flip .sv-photo { order: 0; }
+  .sv-photo { max-width: 320px; }
+}
+
+/* Two-column variant of the homepage columns */
+.columns-2 { grid-template-columns: repeat(2, 1fr); }
+
+@media (max-width: 680px) {
+  .columns-2 { grid-template-columns: 1fr; }
+}
+
+
 /* ── HOMEPAGE — SERVICES TEASER ──────────────────────────── */
 
 .home-services {
